@@ -66,3 +66,8 @@ Download latest stable version golang from [donwload page](https://go.dev/doc/in
 ```
 $ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 ```
+
+10. Install mlx-lm
+```
+$ uv tool install mlx-lm
+```
